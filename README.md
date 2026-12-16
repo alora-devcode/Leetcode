@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/alora-devcode/Leetcode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/alora-devcode/Leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/alora-devcode/Leetcode/tree/master/0283-move-zeroes) |
+| [1732-find-the-highest-altitude](https://github.com/alora-devcode/Leetcode/tree/master/1732-find-the-highest-altitude) |
 ## Hash Table
 |  |
 | ------- |
@@ -52,4 +53,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0125-valid-palindrome](https://github.com/alora-devcode/Leetcode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/alora-devcode/Leetcode/tree/master/0344-reverse-string) |
+## Prefix Sum
+|  |
+| ------- |
+| [1732-find-the-highest-altitude](https://github.com/alora-devcode/Leetcode/tree/master/1732-find-the-highest-altitude) |
 <!---LeetCode Topics End-->
