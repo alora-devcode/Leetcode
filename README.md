@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/alora-devcode/Leetcode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/alora-devcode/Leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/alora-devcode/Leetcode/tree/master/0283-move-zeroes) |
+| [0682-baseball-game](https://github.com/alora-devcode/Leetcode/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/alora-devcode/Leetcode/tree/master/0704-binary-search) |
 | [1732-find-the-highest-altitude](https://github.com/alora-devcode/Leetcode/tree/master/1732-find-the-highest-altitude) |
 ## Hash Table
@@ -64,8 +65,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/alora-devcode/Leetcode/tree/master/0020-valid-parentheses) |
+| [0682-baseball-game](https://github.com/alora-devcode/Leetcode/tree/master/0682-baseball-game) |
 ## Bracket Sequences
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/alora-devcode/Leetcode/tree/master/0020-valid-parentheses) |
+## Simulation
+|  |
+| ------- |
+| [0682-baseball-game](https://github.com/alora-devcode/Leetcode/tree/master/0682-baseball-game) |
 <!---LeetCode Topics End-->
