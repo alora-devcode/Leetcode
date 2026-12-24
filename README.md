@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/alora-devcode/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0682-baseball-game](https://github.com/alora-devcode/Leetcode/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/alora-devcode/Leetcode/tree/master/0704-binary-search) |
+| [1539-kth-missing-positive-number](https://github.com/alora-devcode/Leetcode/tree/master/1539-kth-missing-positive-number) |
 | [1732-find-the-highest-altitude](https://github.com/alora-devcode/Leetcode/tree/master/1732-find-the-highest-altitude) |
 ## Hash Table
 |  |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/alora-devcode/Leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/alora-devcode/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0704-binary-search](https://github.com/alora-devcode/Leetcode/tree/master/0704-binary-search) |
+| [1539-kth-missing-positive-number](https://github.com/alora-devcode/Leetcode/tree/master/1539-kth-missing-positive-number) |
 ## Bit Manipulation
 |  |
 | ------- |
