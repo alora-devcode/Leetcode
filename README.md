@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/alora-devcode/Leetcode/tree/master/0009-palindrome-number) |
 | [0268-missing-number](https://github.com/alora-devcode/Leetcode/tree/master/0268-missing-number) |
+| [2843-count-symmetric-integers](https://github.com/alora-devcode/Leetcode/tree/master/2843-count-symmetric-integers) |
 ## Binary Search
 |  |
 | ------- |
@@ -119,4 +120,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/alora-devcode/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Enumeration
+|  |
+| ------- |
+| [2843-count-symmetric-integers](https://github.com/alora-devcode/Leetcode/tree/master/2843-count-symmetric-integers) |
 <!---LeetCode Topics End-->
