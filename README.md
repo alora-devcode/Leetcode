@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/alora-devcode/Leetcode/tree/master/0009-palindrome-number) |
 | [0268-missing-number](https://github.com/alora-devcode/Leetcode/tree/master/0268-missing-number) |
 | [2843-count-symmetric-integers](https://github.com/alora-devcode/Leetcode/tree/master/2843-count-symmetric-integers) |
+| [3894-traffic-signal-color](https://github.com/alora-devcode/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/alora-devcode/Leetcode/tree/master/0383-ransom-note) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/alora-devcode/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/alora-devcode/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/alora-devcode/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -100,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/alora-devcode/Leetcode/tree/master/0682-baseball-game) |
+| [3894-traffic-signal-color](https://github.com/alora-devcode/Leetcode/tree/master/3894-traffic-signal-color) |
 ## String Matching
 |  |
 | ------- |
