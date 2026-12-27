@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/alora-devcode/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0075-sort-colors](https://github.com/alora-devcode/Leetcode/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/alora-devcode/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/alora-devcode/Leetcode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/alora-devcode/Leetcode/tree/master/0268-missing-number) |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/alora-devcode/Leetcode/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/alora-devcode/Leetcode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/alora-devcode/Leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/alora-devcode/Leetcode/tree/master/0349-intersection-of-two-arrays) |
@@ -67,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/alora-devcode/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0075-sort-colors](https://github.com/alora-devcode/Leetcode/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/alora-devcode/Leetcode/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/alora-devcode/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/alora-devcode/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -129,4 +132,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2843-count-symmetric-integers](https://github.com/alora-devcode/Leetcode/tree/master/2843-count-symmetric-integers) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/alora-devcode/Leetcode/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/alora-devcode/Leetcode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
