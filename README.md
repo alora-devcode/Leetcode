@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/alora-devcode/Leetcode/tree/master/0704-binary-search) |
 | [1539-kth-missing-positive-number](https://github.com/alora-devcode/Leetcode/tree/master/1539-kth-missing-positive-number) |
 | [1732-find-the-highest-altitude](https://github.com/alora-devcode/Leetcode/tree/master/1732-find-the-highest-altitude) |
+| [3925-concatenate-array-with-reverse](https://github.com/alora-devcode/Leetcode/tree/master/3925-concatenate-array-with-reverse) |
 ## Hash Table
 |  |
 | ------- |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0682-baseball-game](https://github.com/alora-devcode/Leetcode/tree/master/0682-baseball-game) |
 | [3894-traffic-signal-color](https://github.com/alora-devcode/Leetcode/tree/master/3894-traffic-signal-color) |
+| [3925-concatenate-array-with-reverse](https://github.com/alora-devcode/Leetcode/tree/master/3925-concatenate-array-with-reverse) |
 ## String Matching
 |  |
 | ------- |
