@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/alora-devcode/Leetcode/tree/master/0704-binary-search) |
 | [1539-kth-missing-positive-number](https://github.com/alora-devcode/Leetcode/tree/master/1539-kth-missing-positive-number) |
 | [1732-find-the-highest-altitude](https://github.com/alora-devcode/Leetcode/tree/master/1732-find-the-highest-altitude) |
+| [2506-count-pairs-of-similar-strings](https://github.com/alora-devcode/Leetcode/tree/master/2506-count-pairs-of-similar-strings) |
 | [3925-concatenate-array-with-reverse](https://github.com/alora-devcode/Leetcode/tree/master/3925-concatenate-array-with-reverse) |
 ## Hash Table
 |  |
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/alora-devcode/Leetcode/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/alora-devcode/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0383-ransom-note](https://github.com/alora-devcode/Leetcode/tree/master/0383-ransom-note) |
+| [2506-count-pairs-of-similar-strings](https://github.com/alora-devcode/Leetcode/tree/master/2506-count-pairs-of-similar-strings) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/alora-devcode/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Divide and Conquer
 |  |
@@ -42,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/alora-devcode/Leetcode/tree/master/0169-majority-element) |
 | [0383-ransom-note](https://github.com/alora-devcode/Leetcode/tree/master/0383-ransom-note) |
+| [2506-count-pairs-of-similar-strings](https://github.com/alora-devcode/Leetcode/tree/master/2506-count-pairs-of-similar-strings) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/alora-devcode/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
@@ -68,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/alora-devcode/Leetcode/tree/master/0268-missing-number) |
+| [2506-count-pairs-of-similar-strings](https://github.com/alora-devcode/Leetcode/tree/master/2506-count-pairs-of-similar-strings) |
 ## Two Pointers
 |  |
 | ------- |
@@ -90,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/alora-devcode/Leetcode/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/alora-devcode/Leetcode/tree/master/0383-ransom-note) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/alora-devcode/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [2506-count-pairs-of-similar-strings](https://github.com/alora-devcode/Leetcode/tree/master/2506-count-pairs-of-similar-strings) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/alora-devcode/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/alora-devcode/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
